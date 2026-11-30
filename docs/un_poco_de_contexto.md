@@ -18,6 +18,7 @@ Datos de la ficha de Generation MSX (ver fuentes):
 | Tipo | Revista en disco, edición recopilatoria («soushuuhen» = edición recopilatoria) |
 | Desarrollo | Momonoki House |
 | Fecha | Noviembre de 1991 |
+| Soporte | Disquete de 3,5" de doble densidad |
 | Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
 | Sonido | PSG y MSX-Music |
 | Control | Teclado y joystick, un jugador |
