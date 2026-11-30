@@ -35,5 +35,4 @@ Aventura de texto con imágenes y música, de temática romántica y adulta, con
 - [Todo el software de Momonoki House – Generation MSX](https://www.generation-msx.nl/company/momonoki-house/221/software/)
 - [Longplay de *Sanatorium of Romance 2* (Peach Up Special 2) – YouTube](https://www.youtube.com/watch?v=pNNGrzKw5fg)
 
-*Los datos proceden de bases de datos colaborativas y pueden contener errores; conviene contrastarlos antes de publicarlos como definitivos.*
 [^1]: "Warai" es un equivalente de "lol", indicando que no hay que tomar en serio el término "Soushuuhen", que en japonés indica una obra seria.
