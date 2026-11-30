@@ -30,14 +30,6 @@ La ficha no detalla qué programas contiene cada disco. Según el análisis hech
 ## *The Sanatorium of Romance 2*
 Aventura de texto con imágenes y música, de temática romántica y adulta, continuación de *The Sanatorium of Romance*, incluido en *Peach Up 6* (1990). Se maneja con un menú de comandos (見る / はなす / さわる / かんがえる) y muestra el texto en una caja de diálogo de tres líneas. El subtítulo «GREEN» del título conserva en esta versión la fuente grande original.
 
-## Qué documenta este repositorio
-- El texto traducido (`*_texto_*.tsv`) y los créditos.
-- Notas básicas y técnicas sobre los cambios hechos al disco.
-- Cambios principales respecto al original: el juego arranca directamente en *Sanatorium of Romance 2* (se quitó el menú de selección y el segundo juego para ganar espacio), letra latina de 8 píxeles con ajuste de línea y un cargador que lee el texto traducido por trozos desde el disco.
-
-## Traducciones anteriores
-La ficha de Generation MSX no lista ninguna traducción. No he encontrado datos fiables sobre otras traducciones de esta entrega; conviene comprobarlo antes de publicar la afirmación de que no existe ninguna.
-
 ## Fuentes
 - [Peach Up Special 2 (laugh) – Generation MSX](https://generation-msx.nl/software/momonoki-house/peach-up-special-2-laugh/1567)
 - [Todo el software de Momonoki House – Generation MSX](https://www.generation-msx.nl/company/momonoki-house/221/software/)
