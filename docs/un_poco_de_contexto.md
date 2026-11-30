@@ -18,15 +18,15 @@ Datos de la ficha de Generation MSX (ver fuentes):
 | Tipo | Revista en disco, edición recopilatoria («soushuuhen» = edición recopilatoria) |
 | Desarrollo | Momonoki House |
 | Fecha | Noviembre de 1991 |
-| Soporte | Disquete de 3,5" de doble densidad |
+| Soporte | 4 disquetes de 3,5" de doble densidad |
 | Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
 | Sonido | PSG y MSX-Music |
 | Control | Teclado y joystick, un jugador |
 | Idioma | Japonés |
-| Código de producto | PU-9102 |
+| Código de producto | PU-9102 (precio de venta indicado: 7.800 yenes) |
 | Créditos de la ficha | Gráficos del título: Donkey; ilustración de la caja: Nanno Koto; diseño de personajes: Mon-mon y Nanno Koto |
 
-La ficha no detalla qué programas contiene cada disco. Según el análisis hecho para esta traducción, la imagen `Peach Up Special 2 - Disk 2.dsk` es un disco independiente, con un menú inicial que daba acceso a dos juegos: *Sanatorium of Romance 2* y otro titulado «また チンと手と».
+Según el análisis hecho para esta traducción, `Peach Up Special 2 - Disk 2.dsk` es un disco independiente, con un menú inicial que daba acceso a dos juegos: *Sanatorium of Romance 2* y otro titulado *また チンと手と*.
 
 ## *The Sanatorium of Romance 2: GREEN*
 Aventura de texto con imágenes y música, de temática romántica y adulta, continuación de *The Sanatorium of Romance*, incluido en *Peach Up 6* (1990). Se maneja con un menú de comandos (見る / はなす / さわる / かんがえる) y muestra el texto en una caja de diálogo de tres líneas. El subtítulo «GREEN» del título conserva en esta versión la fuente grande original.
