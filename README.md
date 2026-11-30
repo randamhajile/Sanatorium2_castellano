@@ -5,15 +5,11 @@ El repositorio **no incluye el juego**: solo el parche IPS que convierte el jueg
 ## Capturas
 
 Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
-| | 
-|---|
-| ![Pantalla de título](images/captura1.png) |
-| Pantalla de título|
 
 | | |
 |---|---|
-| ![Inicio de juego](images/captura2.png) | ![Saki, Yuko y Saya](images/captura3.png) |
-| Inicio de juego | Las protagonistas principales: Saki, Yuko y Saya |
+| ![Mia](images/captura1.png) | ![Ryo](images/captura2.png) |
+| Mia | Ryo |
 
 ## Qué necesitas
 
