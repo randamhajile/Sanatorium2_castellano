@@ -1,7 +1,8 @@
 # *The Sanatorium of Romance 2: GREEN* en castellano (MSX2)
 Traducción completa al castellano del juego *The Sanatorium of Romance 2: GREEN* (Momonoki House, 1991) de MSX2, que salió en formato disquete de doble densidad (720 KB) como disco B del número especial de la revista *Peach Up*, con el título *Peach Up Soushuuhen II (Warai)*. Dicho juego es un *Adventure Game*, tal como se definía en la época, con escenas bastante subidas de tono, tal como era habitual en los juegos de esta revista. Este juego es muy sencillo de jugar, solo hay que ir dando a las opciones y avanzar en la historia. Se trata de la secuela de The Sanatorium of Romance*. En este caso tenemos dos protagonistas hospitalizados en el sanatorio, Mia y Ryo, y se enfoca en los intentos de este por entablar una relación amorosa con Mia, pero esta guarda un secreto...
 
-Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés) y la extensión fmpac. El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo.
+Se ha probado su funcionamiento en el emulador openMSX con un Sony HB-F500 (MSX2 japonés) y la extensión fmpac.
+El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo.
 ## Capturas
 | | |
 |---|---|
