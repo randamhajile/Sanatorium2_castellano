@@ -27,7 +27,7 @@ Datos de la ficha de Generation MSX (ver fuentes):
 
 La ficha no detalla qué programas contiene cada disco. Según el análisis hecho para esta traducción, la imagen `Peach Up Special 2 - Disk 2.dsk` es un disco independiente, con un menú inicial que daba acceso a dos juegos: *Sanatorium of Romance 2* y otro titulado «また チンと手と».
 
-## *The Sanatorium of Romance 2*
+## *The Sanatorium of Romance 2: GREEN*
 Aventura de texto con imágenes y música, de temática romántica y adulta, continuación de *The Sanatorium of Romance*, incluido en *Peach Up 6* (1990). Se maneja con un menú de comandos (見る / はなす / さわる / かんがえる) y muestra el texto en una caja de diálogo de tres líneas. El subtítulo «GREEN» del título conserva en esta versión la fuente grande original.
 
 ## Fuentes
