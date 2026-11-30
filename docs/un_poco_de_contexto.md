@@ -14,7 +14,7 @@ Datos de la ficha de Generation MSX (ver fuentes):
 
 | | |
 |---|---|
-| Título original | ピーチアップ総集編II（笑）, «Peach Up Soushuuhen II (Warai)»; "Warai" es un equivalente de "lol", indicando que no hay que tomar en serio el término "Soushuuhen" que en japonés indica una obra seria» |
+| Título original | ピーチアップ総集編II（笑）, «Peach Up Soushuuhen II (Warai)[^1]» |
 | Tipo | Revista en disco, edición recopilatoria («soushuuhen» = edición recopilatoria) |
 | Desarrollo | Momonoki House |
 | Fecha | Noviembre de 1991 |
@@ -36,3 +36,4 @@ Aventura de texto con imágenes y música, de temática romántica y adulta, con
 - [Longplay de *Sanatorium of Romance 2* (Peach Up Special 2) – YouTube](https://www.youtube.com/watch?v=pNNGrzKw5fg)
 
 *Los datos proceden de bases de datos colaborativas y pueden contener errores; conviene contrastarlos antes de publicarlos como definitivos.*
+[^1]"Warai" es un equivalente de "lol", indicando que no hay que tomar en serio el término "Soushuuhen", que en japonés indica una obra seria.
