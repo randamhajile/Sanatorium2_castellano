@@ -1,4 +1,4 @@
-# Sanatorium of Romance 2: Green — Notas técnicas del parche de traducción al castellano
+# Notas técnicas del parche de traducción al castellano
 
 Notas sobre los cambios hechos al disco original (`Peach Up Special 2 - Disk 2.dsk`, MSX2, 737.280 bytes) para traducir el juego del japonés al castellano. Este documento no contiene texto del juego.
 
