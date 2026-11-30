@@ -14,7 +14,7 @@ Datos de la ficha de Generation MSX (ver fuentes):
 
 | | |
 |---|---|
-| Título original | ピーチアップ総集編II（笑）, «Peach Up Soushuuhen II (Warai)»; el título oficial termina en «(laugh)» |
+| Título original | ピーチアップ総集編II（笑）, «Peach Up Soushuuhen II (Warai)»; "Warai" es un equivalente de "lol", indicando que no hay que tomar en serio el término "Soushuuhen" que en japonés indica una obra seria» |
 | Tipo | Revista en disco, edición recopilatoria («soushuuhen» = edición recopilatoria) |
 | Desarrollo | Momonoki House |
 | Fecha | Noviembre de 1991 |
