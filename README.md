@@ -50,7 +50,7 @@ El resultado debe ser este:
 
 ## Créditos
 
-* **Juego original:** サナトリウム・オブ・ロマンス2: GREEN (The Sanatorium of Romance: GREEN), Momonoki House, 1991.
+* **Juego original:** サナトリウム・オブ・ロマンス2: GREEN (The Sanatorium of Romance 2: GREEN), Momonoki House, 1991.
 * **Traducción inicial e ingeniería inversa:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
 
