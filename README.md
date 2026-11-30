@@ -1,2 +1,66 @@
-# Sanatorium2_castellano
-Traducción al castellano de The Sanatorium of Romance 2: Green para MSX
+# *The Sanatorium of Romance 2: GREEN* en castellano (MSX2)
+Traducción completa al castellano del juego *The Sanatorium of Romance 2: GREEN* (Momonoki House, 1991) de MSX2, que salió en formato disquete de doble densidad (720 KB) como disco B del número especial *Peach Up Soushuuhen II (Warai)*. Dicho juego es un *Adventure Game*, tal como se definía en la época, con escenas bastante subidas de tono, tal como era habitual en los juegos de esta revista. Este juego es muy sencillo de jugar, solo hay que ir dando a las opciones y avanzar en la historia. Se trata de la secuela de The Sanatorium of Romance*. En este caso tenemos dos protagonistas hospitalizados en el sanatorio, Mia y Ryo, y se enfoca en los intentos de este por entablar una relación amorosa con Mia, pero esta guarda un secreto...
+
+El repositorio **no incluye el juego**: solo el parche IPS que convierte el juego al idioma castellano, con instrucciones para aplicarlo.
+## Capturas
+
+Versión traducida (v1.0) en openMSX, con un Sony HB-F500 (MSX2 japonés).
+| | 
+|---|
+| ![Pantalla de título](images/captura1.png) |
+| Pantalla de título|
+
+| | |
+|---|---|
+| ![Inicio de juego](images/captura2.png) | ![Saki, Yuko y Saya](images/captura3.png) |
+| Inicio de juego | Las protagonistas principales: Saki, Yuko y Saya |
+
+## Qué necesitas
+
+El juego correspondiente en formato DSK, exactamente este:
+
+| | Valor |
+| --- | --- |
+| Nombre habitual | `Peach Up Special 2 - Disk 2.dsk` |
+| Tamaño | 737 280 bytes |
+| CRC32 | `96ebfb74` |
+| MD5 | `92a23b59c693f93b2bcf24c4ff3b5138` |
+| SHA-1 | `98de913837eefe9fee84da4ff0368092349290f8` |
+
+El parche es [`releases/SOR2_ES_v1.0.ips`](releases/SOR2_ES_v1.0.ips), también disponible en la página de la release v1.0.
+
+
+## Cómo aplicar el parche
+
+Elige una de estas formas:
+
+
+**Con Floating IPS o Lunar IPS** (Windows): «Apply Patch», elige el `.ips` y después el DSK en japonés. Trabaja sobre una copia, porque Lunar IPS modifica el fichero elegido.
+
+
+El resultado debe ser este:
+
+| | Valor |
+| --- | --- |
+| Tamaño | 737 280 bytes |
+| CRC32 | `8ee5b3f1` |
+| MD5 | `6a74e887f79f15fdc3a3888cf06cb5c5` |
+| SHA-1 | `8e79a0b08812706f93979cf725b44edaf44c5213` |
+
+## Qué hay en el repositorio
+
+- `releases/SOR2_ES_v1.0.ips`: el parche.
+- `docs/`: notas técnicas y otros datos.
+
+**No se incluyen ni el disquete original ni el traducido.**
+
+## Pruebas
+
+- Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony HB-F500 con fmpac (emulador openMSX).
+
+## Créditos
+
+* **Juego original:** サナトリウム・オブ・ロマンス2: GREEN (The Sanatorium of Romance: GREEN), Momonoki House, 1990.
+* **Traducción inicial e ingeniería inversa:** Claude.
+* **Traducción final, revisión y edición:** randamhajile.
+
