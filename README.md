@@ -50,7 +50,7 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 
 ## Créditos
 
-* **Juego original:** サナトリウム・オブ・ロマンス2: GREEN (The Sanatorium of Romance 2: GREEN), Momonoki House, 1991.
+* **Juego original:** サナトリウム・オブ・ロマンス 2 GREEN (The Sanatorium of Romance 2: GREEN), Momonoki House, 1991.
 * **Traducción inicial e ingeniería inversa:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
 
