@@ -34,7 +34,7 @@ Aventura de texto con imágenes y música, de temática romántica y adulta, con
 
 ## Fuentes
 - [Peach Up Special 2 (laugh) – Generation MSX](https://generation-msx.nl/software/momonoki-house/peach-up-special-2-laugh/1567)
-- [Peach Up Soshu hen II Kakko Warai] – Game Preservation Society](https://www.gamepres.org/en/catalog/?id=8811006458007&cat=1&tab=basic)
+- [Peach Up Soshu hen II Kakko Warai – Game Preservation Society](https://www.gamepres.org/en/catalog/?id=8811006458007&cat=1&tab=basic)
 - [Todo el software de Momonoki House – Generation MSX](https://www.generation-msx.nl/company/momonoki-house/221/software/)
 - [Longplay de *Sanatorium of Romance 2* (Peach Up Special 2) – YouTube](https://www.youtube.com/watch?v=pNNGrzKw5fg)
 
