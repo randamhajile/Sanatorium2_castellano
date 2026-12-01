@@ -17,7 +17,7 @@ Datos de la ficha de Generation MSX y Game Preservation Society (ver fuentes):
 | Título original | ピーチアップ総集編II（笑）, «Peach Up Soushuuhen II (Warai)[^1]» |
 | Tipo | Revista en disco, edición recopilatoria («soushuuhen» = edición recopilatoria) |
 | Desarrollo | Momonoki House |
-| Edición | Compile |
+| Edición | Kabushiki Kaisha Compile |
 | Fecha | Noviembre de 1991 |
 | Soporte | 4 disquetes de 3,5" de doble densidad |
 | Requisitos | MSX2, 64 KB de RAM, 128 KB de VRAM |
