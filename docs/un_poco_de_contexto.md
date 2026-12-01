@@ -1,5 +1,5 @@
 ## La serie *Peach Up*
-*Peach Up* (ピーチアップ) es una serie japonesa de **revistas en disco** para MSX2, publicada por **Momonoki House** entre 1989 y 1991. Una revista en disco es un disquete que mezcla juegos, historias y secciones variadas en un solo programa. La serie se clasifica como «variedades» y contenido para adultos. Su orden aproximado es:
+*Peach Up* (ピーチアップ) es una serie japonesa de **revistas en disco** para MSX2, publicada por **Momonoki House** (que realmente era la desarrolladora Compile) entre 1989 y 1991. Una revista en disco es un disquete que mezcla juegos, historias y secciones variadas en un solo programa. La serie se clasifica como «variedades» y contenido para adultos. Su orden aproximado es:
 
 | Entrega | Año |
 |---|---|
