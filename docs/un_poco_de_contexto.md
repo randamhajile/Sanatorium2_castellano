@@ -15,7 +15,7 @@ Datos de la ficha de Generation MSX y Game Preservation Society (ver fuentes):
 | | |
 |---|---|
 | Título original | ピーチアップ総集編II（笑）, «Peach Up Sōshū hen II (Warai)[^1]» |
-| Tipo | Revista en disco, edición recopilatoria («soushuuhen» = edición recopilatoria) |
+| Tipo | Revista en disco, edición recopilatoria («sōshū hen» = edición recopilatoria) |
 | Desarrollo | Momonoki House |
 | Edición | Kabushiki Kaisha Compile |
 | Fecha | Noviembre de 1991 |
