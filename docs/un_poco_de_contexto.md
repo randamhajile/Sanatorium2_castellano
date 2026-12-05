@@ -9,7 +9,7 @@
 | Peach Up Special (総集編) | 1991 |
 | **Peach Up Special 2** (総集編II（笑）) | **1991** |
 
-## Peach Up Special 2
+## *Peach Up Special 2*
 Datos de la ficha de Generation MSX y Game Preservation Society (ver fuentes):
 
 | | |
