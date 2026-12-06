@@ -4,8 +4,8 @@ Estamos en el año 1997. Hay una ciudad donde no cesa de caer lluvia ácida y se
 Los únicos que tienen energía son los jóvenes que se enfrentan constantemente por el cristal (una droga). Aquellos chicos y chicas que ya no pueden soportar el aire contaminado se han refugiado en un sanatorio.
 Quiero compartir con vosotros el amor y la tristeza —tan puros precisamente porque solo podemos vivir en ese mundo aislado— que sentimos…
 
-★ ¡Por fin llega la esperadísima secuela de la obra maestra «Sanatorium of Romance», publicada en el número 6 de Peach Up y que despertó una enorme acogida!
-★ Aunque adopta un sistema de juego sumamente sencillo, cuenta con mensajes variados, gráficos de gran tamaño y, además, una música de fondo (BGM) exquisita compuesta íntegramente para esta obra: ¡una obra maestra digna de una segunda entrega!
+★ ¡Por fin llega la esperadísima secuela de la obra maestra «Sanatorium of Romance», publicada en el número 6 de Peach Up y que despertó una enorme acogida!/
+★ Aunque adopta un sistema de juego sumamente sencillo, cuenta con mensajes variados, gráficos de gran tamaño y, además, una música de fondo (BGM) exquisita compuesta íntegramente para esta obra: ¡una obra maestra digna de una segunda entrega!/
 ★ Sin trampas insidiosas, un clímax impactante que cualquier jugador puede llegar a ver.
 
 ## Créditos y Atribución
