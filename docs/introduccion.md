@@ -6,7 +6,7 @@ Quiero compartir con vosotros el amor y la tristeza —tan puros precisamente po
 
 ★ ¡Por fin llega la esperadísima secuela de la obra maestra *Sanatorium of Romance*, publicada en el número 6 de *Peach Up* y que despertó una enorme acogida!\
 ★ Aunque adopta un sistema de juego sumamente sencillo, cuenta con mensajes variados, gráficos de gran tamaño y, además, una música de fondo (BGM) exquisita compuesta íntegramente para esta obra: ¡una obra maestra digna de una segunda entrega!\
-★ Sin trampas insidiosas, un clímax impactante que cualquier jugador puede llegar a ver.
+★ Una experiencia impactante y alucinante, al alcance de todos, sin trucos ocultos.
 
 ## Créditos y Atribución
 
