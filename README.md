@@ -60,4 +60,5 @@ Partida completa terminada por randamhajile en el ordenador MSX2 japonés Sony H
 * **Juego original:** サナトリウム・オブ・ロマンス 2 GREEN (The Sanatorium of Romance 2: GREEN), Momonoki House, 1991.
 * **Traducción inicial e ingeniería inversa:** Claude.
 * **Traducción final, revisión y edición:** randamhajile.
+* * **Imagen de carátula:** Desgalitxat MSX (2007). *MSX Collection Covers* [DVD-ROM].
 * **Licencia:** Este es un proyecto de traducción realizado por fans sin ánimo de lucro. No se distribuye ningún archivo original del juego; para aplicar el parche es necesario disponer de una copia legítima del mismo.
